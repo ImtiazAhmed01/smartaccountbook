@@ -104,7 +104,24 @@ function fileToGenerativePart(filePath, mimeType) {
         }
     };
 }
+/* ----------------- Routes ----------------- */
+app.get('/', (req, res) => res.send('Dokan Ledger AI Server is running!'));
 
+// upsert user
+app.post('/users', async (req, res) => {
+    const user = req.body;
+    if (!user?.uid) return res.status(400).send({ message: 'Missing uid' });
+    try {
+        const updated = await User.findOneAndUpdate(
+            { uid: user.uid },
+            user,
+            { upsert: true, new: true, setDefaultsOnInsert: true }
+        );
+        res.status(201).send(updated);
+    } catch (err) {
+        res.status(500).send({ message: 'Error saving user', error: err.message });
+    }
+});
 
 /* ----------------- Start server ----------------- */
 app.listen(port, () => {
