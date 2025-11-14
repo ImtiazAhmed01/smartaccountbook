@@ -11,7 +11,7 @@ const About = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
       >
-        About Dokan Ledger AI
+        About Smart Accountant
       </motion.h1>
 
       {/* App description */}

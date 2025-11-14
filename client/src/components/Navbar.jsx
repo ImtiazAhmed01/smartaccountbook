@@ -43,7 +43,7 @@ const Navbar = () => {
           </ul>
         </div>
         <Link to="/" className="btn btn-ghost text-xl">
-          <img src={img} className='w-14' alt="" /> Khaata Bot
+          <img src={img} className='w-14' alt="" /> Smart Accountant
         </Link>
       </div>
 

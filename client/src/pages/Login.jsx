@@ -152,7 +152,7 @@ const Login = () => {
       {/* Greeting Header */}
       <div className="text-center mb-8">
         <h1 className="text-2xl md:text-3xl font-bold text-gray-800">
-          স্বাগতম KhaataBot <br /> Please Login
+          স্বাগতম Smart Accountant <br /> Please Login
         </h1>
         <p className="mt-2 text-gray-500">
           Access your dashboard to view sales reports and insights

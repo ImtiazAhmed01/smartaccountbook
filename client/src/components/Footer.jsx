@@ -7,7 +7,7 @@ const Footer = () => {
                 <aside>
                     <img src={logo} className='w-22' alt="" />
                     <p>
-                        Khaata Bot.
+                        Smart Accountant.
                         <br />
                         Local Business, Intelliget Growth
                     </p>
